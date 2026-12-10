@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`efc1f43`](https://github.com/stdlib-js/stdlib/commit/efc1f435864860994db5293d54d2c5b6762c6879) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mgf` [(#17121)](https://github.com/stdlib-js/stdlib/pull/17121) _(by Kartik)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`8fe5901`](https://github.com/stdlib-js/stdlib/commit/8fe590181a8c6aaf420c1ff44290d77ddb743f24) - **test:** migrate `stats/base/dists/binomial/mgf` to ULP-based assertions [(#14890)](https://github.com/stdlib-js/stdlib/pull/14890) _(by Aryan kumar)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
@@ -28,10 +30,11 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Kartik
 -   Philipp Burckhardt
 -   Vishal Gaikwad
 
